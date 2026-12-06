@@ -11,3 +11,8 @@ cart.add(new MusicAlbum(1008, 'Meteora', 'Linkin Park', 900));
 cart.add(new Movie('Мстители', 1009, 500, 2012, 'США', 'Avengers Assemble!', ['фантастика', 'боевик', 'фэнтези', 'приключения'], 137));
 
 console.log(cart.items);
+
+console.log(cart.totalCost);
+console.log(cart.totalCostDiscount(20));
+cart.deleteItem(1009);
+console.log(cart.items);
